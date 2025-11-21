@@ -1,0 +1,7 @@
+streamlit
+python-docx
+fpdf
+pillow
+reportlab
+pandas
+numpy
