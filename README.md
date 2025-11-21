@@ -4,4 +4,4 @@ cd RESUME-BUILDER
 
 pip install -r requirements.txt
 
-streamlit run app.py
+streamlit run airesume.py
